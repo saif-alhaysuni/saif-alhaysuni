@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Saif Alhaysuni 
 
-<!--
-**saif-alhaysuni/saif-alhaysuni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Web Developer** with a focus on **Web Application Security**  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Front-end:** HTML, CSS, JavaScript (DOM, async/await, REST APIs)
+- **Back-end:** PHP fundamentals
+- **Security:** hands-on practice with OWASP Top 10 — SQL Injection, XSS, session attacks (DVWA, Burp Suite, PortSwigger Web Security Academy)
+
+## Currently
+
+- Publishing my web projects here
+- freeCodeCamp: Responsive Web Design & JavaScript Algorithms and Data Structures
+- Studying networking fundamentals toward CCNA
+
